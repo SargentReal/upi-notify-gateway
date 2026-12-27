@@ -1,6 +1,5 @@
 # upi-notify-gateway
 
-[![CI](https://github.com/SargentReal/upi-notify-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/SargentReal/upi-notify-gateway/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![Dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen.svg)](pyproject.toml)
